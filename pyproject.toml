@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solar-estimator"
+version = "0.1.0"
+description = "Estimate annual solar PV energy yield from a clear-sky model"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+solar-estimator = "solar_estimator.cli:main"
+
+[tool.setuptools]
+packages = ["solar_estimator"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
